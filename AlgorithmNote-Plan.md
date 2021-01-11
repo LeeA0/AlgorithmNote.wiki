@@ -1,6 +1,6 @@
 # Welcome to the AlgorithmNote wiki!
 
-## Algorithm Study 계획
+## AlgorithmNote 계획
 
 ### 1. 회의 일정
 
